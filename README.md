@@ -276,5 +276,6 @@ We encourage your contributions to EarthScape! Detailed instructions to come, or
     journal = {arXiv preprint arXiv:2503.15625},
     doi     = {10.48550/arXiv.2503.15625},
     url     = {https://doi.org/10.48550/arXiv.2503.15625}
+    note    = {Accepted to the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027).}
 }
 ```
